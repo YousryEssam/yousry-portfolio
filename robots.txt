@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yousryessam.github.io/yousry-portfolio/sitemap.xml
