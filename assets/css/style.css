@@ -212,3 +212,5 @@ main,footer.footer{position:relative;z-index:1}
 @keyframes fabp{0%{transform:scale(1);opacity:.5}70%{transform:scale(1.55);opacity:0}100%{opacity:0}}
 @media(max-width:960px){.scroll-cue,.glow{display:none}}
 @media(prefers-reduced-motion:reduce){.hero-text>*,.hero-art{animation:none}.scroll-cue,.glow{display:none}}
+
+.sec-head small{display:block}
