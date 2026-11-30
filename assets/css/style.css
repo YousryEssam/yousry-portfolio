@@ -61,8 +61,13 @@ h3{font-size:19px;margin-bottom:16px}
 [dir=rtl] .info span{letter-spacing:0}
 .info b{font-size:14.5px;overflow-wrap:anywhere;font-weight:600}
 .socials{display:flex;flex-wrap:wrap;gap:8px}
-.socials a{padding:7px 14px;border-radius:10px;border:1px solid var(--bd);font-size:13.5px;color:var(--mu);transition:.2s}
+.socials a{display:inline-flex;align-items:center;gap:9px;padding:5px 14px 5px 5px;border-radius:10px;border:1px solid var(--bd);font-size:13.5px;color:var(--mu);transition:.2s}
+html[dir=rtl] .socials a{padding:5px 5px 5px 14px}
 .socials a:hover{color:var(--tx);border-color:var(--b)}
+.socials a .ic{width:26px;height:26px;border-radius:7px;background:#fff;display:grid;place-items:center;flex:none;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.socials a .ic img,.socials a .ic svg{width:17px;height:17px;object-fit:contain}
+.cf-live{margin:10px 0 0;font-size:13px;color:var(--mu)}
+.cf-live b{color:var(--tx);font-weight:600}
 .sk{margin-bottom:18px}.sk h4{font-size:12.5px;color:var(--mu);text-transform:uppercase;letter-spacing:.1em;margin-bottom:9px;font-weight:600}
 [dir=rtl] .sk h4{letter-spacing:0}
 .tags{display:flex;flex-wrap:wrap;gap:8px}

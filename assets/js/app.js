@@ -56,3 +56,20 @@ if(!RM&&matchMedia('(pointer:fine)').matches){
 render();
 const h=$('.hero .reveal');observe();setTimeout(()=>{$$('.hero .reveal').forEach(n=>n.classList.add('in'));count(document.querySelector('.stats'))},150);
 })();
+
+/* Live Codeforces rating (fails silent) */
+(async function(){
+  const el=document.getElementById('cfLive');if(!el)return;
+  try{
+    const r=await fetch('https://codeforces.com/api/user.info?handles=Yousry_Essam');
+    const d=await r.json();
+    if(d.status==='OK'&&d.result&&d.result[0]){
+      const u=d.result[0];
+      if(u.rating){
+        const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+        el.innerHTML='<b>Codeforces</b> &middot; rating <b>'+u.rating+'</b> ('+cap(u.rank)+') &middot; max <b>'+u.maxRating+'</b>';
+        el.hidden=false;
+      }
+    }
+  }catch(e){}
+})();
